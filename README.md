@@ -19,3 +19,4 @@ Knuckles Dating sim: https://micma709-tech.github.io/game_autopsy
 Joystick WASD Controller: https://micma709-tech.github.io/game_controller.html
 Problem Solving: https://micma709-tech.github.io/febreeze
 Stepper: https://micma709-tech.github.io/stepper.md
+3d Scanner: https://micma709-tech.github.io/3dscanner
